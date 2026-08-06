@@ -1,0 +1,3 @@
+Lesson 9 GitHub Practice
+
+This is my first Git repository created for Lesson 9.
